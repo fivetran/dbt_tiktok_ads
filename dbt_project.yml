@@ -1,5 +1,5 @@
 name: 'tiktok_ads'
-version: '1.7.0'
+version: '1.8.0'
 config-version: 2
 require-dbt-version: [">=1.10.0", "<3.0.0"]
 models:
@@ -10,7 +10,7 @@ models:
       +materialized: table
       +schema: stg_tiktok_ads
       tmp:
-        +materialized: view
+        +materialized: "{{ 'table' if target.type == 'lakecompute' else 'view' }}"
 vars:
   tiktok_ads:
     ad_group_report_hourly: "{{ source('tiktok_ads', 'ad_group_report_hourly') }}"
