@@ -12,5 +12,5 @@ bug_fixes:
 contributors:
 - name: Bishop Kammeraad
   github_handle: porkedchop
-  contribution: Reported the `daily_ctr` and Smart+ landing page issues and opened the fixes in PR #50 and PR #52.
+  contribution: 'Reported the `daily_ctr` and Smart+ landing page issues and opened the fixes in PR #50 and PR #52.'
   pr_number: 52
