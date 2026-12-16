@@ -12,4 +12,4 @@ bug_fixes:
 contributors:
 - name: Bishop Kammeraad
   github_handle: porkedchop
-  contribution: 'Reported the `daily_ctr` and Smart+ landing page issues and opened the fixes in PR #50 and PR #52.'
+  contribution: 'Reported the `daily_ctr` and Smart+ landing page issues and opened the fixes in [PR #50](https://github.com/fivetran/dbt_tiktok_ads/pull/50) and [PR #52](https://github.com/fivetran/dbt_tiktok_ads/pull/52).'
