@@ -3,10 +3,10 @@ bug_fixes:
 - title: Smart+ landing page URLs now come from each history record
   description: '`stg_tiktok_ads__smart_plus_ad_history` now builds `landing_page_url` and `landing_page_urls` from the `landing_page_url_list` of the same history record. Previously, every record included URLs from all past versions of the ad, so `tiktok_ads__url_report` could show landing pages that the ad no longer used.'
   details:
-  - Fixes [Issue #51](https://github.com/fivetran/dbt_tiktok_ads/issues/51). Contributed in [PR #52](https://github.com/fivetran/dbt_tiktok_ads/pull/52).
+  - 'Fixes [Issue #51](https://github.com/fivetran/dbt_tiktok_ads/issues/51). Contributed in [PR #52](https://github.com/fivetran/dbt_tiktok_ads/pull/52).'
 - title: Fixes integer division in `daily_ctr`
   description: '`daily_ctr` now casts `clicks` to a numeric type before dividing in all six end models. Previously, Postgres and Redshift truncated the result to `0` whenever `clicks` was less than `impressions`.'
   details:
-  - Fixes [Issue #49](https://github.com/fivetran/dbt_tiktok_ads/issues/49). Contributed in [PR #50](https://github.com/fivetran/dbt_tiktok_ads/pull/50).
+  - 'Fixes [Issue #49](https://github.com/fivetran/dbt_tiktok_ads/issues/49). Contributed in [PR #50](https://github.com/fivetran/dbt_tiktok_ads/pull/50).'
 contributors:
 - porkedchop
