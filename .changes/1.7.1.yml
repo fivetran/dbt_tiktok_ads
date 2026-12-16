@@ -9,4 +9,4 @@ bug_fixes:
   details:
   - 'Fixes [Issue #49](https://github.com/fivetran/dbt_tiktok_ads/issues/49). Contributed in [PR #50](https://github.com/fivetran/dbt_tiktok_ads/pull/50).'
 contributors:
-- porkedchop
+-  porkedchop
