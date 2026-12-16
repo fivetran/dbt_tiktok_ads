@@ -1,4 +1,5 @@
 version: 1.7.1
+pr_number: 60
 bug_fixes:
 - title: Smart+ landing page URLs now come from each history record
   description: '`stg_tiktok_ads__smart_plus_ad_history` now builds `landing_page_url` and `landing_page_urls` from the `landing_page_url_list` of the same history record. Previously, every record included URLs from all past versions of the ad, so `tiktok_ads__url_report` could show landing pages that the ad no longer used.'
@@ -11,5 +12,5 @@ bug_fixes:
 contributors:
 - name: Bishop Kammeraad
   github_handle: porkedchop
-  contribution: Reported the issue and opened the fix.
-  pr_number: 105
+  contribution: Reported the `daily_ctr` and Smart+ landing page issues and opened the fixes in PR #50 and PR #52.
+  pr_number: 52
